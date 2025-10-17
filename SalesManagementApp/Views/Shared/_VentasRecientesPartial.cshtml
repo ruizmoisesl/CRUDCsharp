@@ -1,0 +1,39 @@
+﻿@model IEnumerable<SalesManagementApp.Models.Ventas>
+
+<div class="card mb-4">
+    <div class="card-header">
+        <h5>Ventas Recientes</h5>
+        <a asp-controller="Ventas" asp-action="Index" class="btn btn-sm btn-outline-primary float-end">Ver Todas</a>
+    </div>
+    <div class="card-body">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Fecha</th>
+                    <th>Cliente</th>
+                    <th>Total</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.VentaId</td>
+                        <td>@item.DateTime.ToString("dd/MM/yyyy")</td>
+                        <td>@item.cliente?.Nombre</td>  <!-- Asume display en cliente -->
+                        <td>$@item.Total.ToString("N2")</td>
+                        <td>
+                            <a asp-action="Details" asp-route-id="@item.VentaId" class="btn btn-sm btn-info">Ver</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+        @if (!Model.Any())
+        {
+            <p class="text-muted">No hay ventas recientes.</p>
+        }
+    </div>
+</div>

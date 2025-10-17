@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\shared\\_ventasrecientespartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\shared\\_ventasrecientespartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\shared\\_estadisticaspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\shared\\_estadisticaspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\models\\ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\models\\ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\detalleventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\detalleventas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\detalleventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\detalleventas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\detalleventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\detalleventas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\detalleventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\detalleventas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\detalleventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\detalleventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\controllers\\detalleventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\controllers\\detalleventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\models\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\models\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\models\\detalleventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\models\\detalleventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\ventas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|c:\\users\\moises\\desktop\\aplicacion\\salesmanagementapp\\salesmanagementapp\\migrations\\20250928132302_fixdetalleventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2003F9B-B29F-41DD-8265-F606951C5A67}|SalesManagementApp\\SalesManagementApp.csproj|solutionrelative:salesmanagementapp\\migrations\\20250928132302_fixdetalleventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAJQAAAAAGAAAAAAEwKwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T14:18:15.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_EstadisticasPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_EstadisticasPartial.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Shared\\_EstadisticasPartial.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_EstadisticasPartial.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Shared\\_EstadisticasPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T14:15:50.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SalesManagementApp\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAA0AAAAAXDMzMzPjvyEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:14:10.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAiwEMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T20:51:18.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "SalesManagementApp\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:58:03.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_VentasRecientesPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_VentasRecientesPartial.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Shared\\_VentasRecientesPartial.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Shared\\_VentasRecientesPartial.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Shared\\_VentasRecientesPartial.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T14:17:16.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwJ8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:42:25.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Index.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\DetalleVentas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Index.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\DetalleVentas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:34:20.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\DetalleVentas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Edit.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\DetalleVentas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:33:16.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Details.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\DetalleVentas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Details.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\DetalleVentas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:32:13.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\DetalleVentas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Delete.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\DetalleVentas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:30:59.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Create.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\DetalleVentas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\DetalleVentas\\Create.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\DetalleVentas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:29:59.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ventas.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\Ventas.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Models\\Ventas.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\Ventas.cs",
+              "RelativeToolTip": "SalesManagementApp\\Models\\Ventas.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:52:45.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250928132302_fixdetalleVentas.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Migrations\\20250928132302_fixdetalleVentas.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Migrations\\20250928132302_fixdetalleVentas.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Migrations\\20250928132302_fixdetalleVentas.cs",
+              "RelativeToolTip": "SalesManagementApp\\Migrations\\20250928132302_fixdetalleVentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:23:03.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DetalleVentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\DetalleVentasController.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Controllers\\DetalleVentasController.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\DetalleVentasController.cs",
+              "RelativeToolTip": "SalesManagementApp\\Controllers\\DetalleVentasController.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAANsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:19:43.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\Productos.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Models\\Productos.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\Productos.cs",
+              "RelativeToolTip": "SalesManagementApp\\Models\\Productos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:18:53.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DetalleVentas.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\DetalleVentas.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Models\\DetalleVentas.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Models\\DetalleVentas.cs",
+              "RelativeToolTip": "SalesManagementApp\\Models\\DetalleVentas.cs",
+              "ViewState": "AgIAABgAAADAl5mZmZkZwBsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:12:37.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Ventas\\Create.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Ventas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Ventas\\Create.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Ventas\\Create.cshtml",
+              "ViewState": "AgIAAAoAAAAg//////8gwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T13:08:48.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "SalesManagementApp\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAHMAAAAAWJWZmZnpv2UAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:06:12.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "SalesManagementApp\\Views\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Moises\\Desktop\\Aplicacion\\SalesManagementApp\\SalesManagementApp\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "SalesManagementApp\\Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T20:48:46.432Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

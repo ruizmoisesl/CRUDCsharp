@@ -1,0 +1,36 @@
+﻿@model SalesManagementApp.Models.ViewModels.DashboardViewModel
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary">
+            <div class="card-body">
+                <h5>Total Ventas</h5>
+                <h2>@Model.TotalVentas</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success">
+            <div class="card-body">
+                <h5>Ventas Mes</h5>
+                <h2>$@Model.TotalVentasMes.ToString("N2")</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info">
+            <div class="card-body">
+                <h5>Total Clientes</h5>
+                <h2>@Model.TotalClientes</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body">
+                <h5>Total General</h5>
+                <h2>$@Model.TotalGeneral.ToString("N2")</h2>
+            </div>
+        </div>
+    </div>
+</div>
